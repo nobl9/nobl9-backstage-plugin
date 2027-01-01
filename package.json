@@ -112,14 +112,14 @@
     "websocket-driver": "0.8.3",
     "terser": "5.51.4",
     "css-what": "8.1.0",
-    "**/@backstage/cli/glob": "14.0.9",
-    "**/@backstage/cli-module-auth/glob": "14.0.9",
-    "**/@backstage/cli-module-build/glob": "14.0.9",
-    "**/@backstage/cli-module-test-jest/glob": "14.0.9",
-    "**/@npmcli/map-workspaces/glob": "14.0.9",
-    "**/@npmcli/package-json/glob": "14.0.9",
-    "**/cacache/glob": "14.0.9",
-    "**/ts-json-schema-generator/glob": "14.0.9"
+    "**/@backstage/cli/glob": "15.0.14",
+    "**/@backstage/cli-module-auth/glob": "15.0.14",
+    "**/@backstage/cli-module-build/glob": "15.0.14",
+    "**/@backstage/cli-module-test-jest/glob": "15.0.14",
+    "**/@npmcli/map-workspaces/glob": "15.0.14",
+    "**/@npmcli/package-json/glob": "15.0.14",
+    "**/cacache/glob": "15.0.14",
+    "**/ts-json-schema-generator/glob": "15.0.14"
   },
   "prettier": "@spotify/prettier-config",
   "files": [
