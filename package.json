@@ -101,7 +101,7 @@
     "@babel/core": "7.29.6",
     "launch-editor": "2.14.2",
     "tough-cookie": "4.1.4",
-    "ws": "8.23.2",
+    "ws": "8.23.4",
     "body-parser": "1.20.9",
     "adm-zip": "0.6.1",
     "smol-toml": "1.9.0",
